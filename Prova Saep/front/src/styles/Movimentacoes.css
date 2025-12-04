@@ -1,0 +1,41 @@
+.mov-container {
+  max-width: 800px;
+  margin: 90px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.mov-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.mov-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.mov-form select,
+.mov-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 16px;
+}
+
+.mov-form button {
+  padding: 12px;
+  background: #4a5cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.mov-form button:hover {
+  background: #3849d6;
+}

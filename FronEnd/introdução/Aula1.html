@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao JS</title>
+</head>
+<body>
+
+    <h1>Aula de JS</h1>
+
+    <script>
+
+        //Alert - Para chamar a atenção do usuário onde ele SÓ tem a opção de dar "OK"
+        //Forma correta
+        window.alert("Olá mundo, vamos quebrar a maldição");
+
+        //Forma usual
+        alert("Vocês vão ganahar no hakatoon!")
+
+        //Confirm - exibe dois botões o "OK" e o "Cancelar"
+        confirm("Você ama front né?")
+
+        //Prompt = ele serve para obter valores do usuário como o input funciona
+        // const = constante valor fixos 
+        // let = valores variaveis dados durante a execução
+        // var = sistema legado, não recomendado, mas funciona
+        // não muito utilizado porque nao armazena em lugar nenhum = prompt("Qual a cor do seu cabelo?")
+        let corcabelo = prompt("Qual a cor do seu cabelo?")
+
+
+        //Exixbir mensagem "" ou '' ou // ou `` 
+        document.write(`a cor do seu cabelo é ${corcabelo}`)
+
+        let nota1 = Number(prompt("Informe sua nota: "))
+        let nota2 = Number(prompt("Informe sua nota: "))
+        let nota3 = Number(prompt("Informe sua nota: "))
+
+        let media = (nota1 + nota2 + nota3)/3
+        alert(`Sua média é ${media}`)
+
+        //Condicionais
+
+        if(media >= 8){
+            document.write("Parabens você foi aprovado")
+        }
+        else{
+            document.write("Você foi promovido a cliente!")
+        }
+
+        //for = eu sei quantas vezes eu quero executar algo
+        for(let i = 10; i > 0; i --){
+            document.write(` Número : ${i} <br>`)
+        }
+
+        //while = existe um condicional para eu para
+        contador = 10
+        while(contador <= 50){
+            document.write(`Valor atual ${contador} <p>`)
+            contador = contador + 5
+        }
+
+        //do while = executo pelo menos 1 vez e depois vejo o condicional
+        let a = 1
+        do{
+            if(a % 2 == 0){
+                document.write("é par <br>")
+            }
+            else{
+                document.write("é impar <br>")
+            }a++
+        }while(a < 20)
+
+        //Switch case = multipla escolha de execuções
+        //Calculadora:
+
+        let numero1 = Number(prompt("Informe um número: "))
+        let numero2 = Number(prompt("Informe um número: "))
+        let operacao = Number(prompt("1 - Somar / 2 - Subtração / 3 - Multiplicação / 4 - Divisão"))
+
+        switch(operacao){
+            case 1:
+                soma = numero1 + numero2
+                document.write(`O resultado é: ${numero1} - ${numero2} =  ${soma} `)
+                break;
+            case 2:
+                subtracao = numero1 - numero2
+                document.write(`O resultado é: ${numero1} - ${numero2} = ${subtracao}`)
+                break;
+            case 3:
+                multiplicacao = numero1 * numero2
+                document.write(`O resultado é: ${numero1} * ${numero2} = ${multiplicacao}`)
+                break;
+            case 4: 
+                divisao = numero1 / numero2
+                document.write(`O resultado é: ${numero1} / ${numero2} = ${divisao}`)
+                break;
+                
+        }
+
+
+
+    </script>
+    
+</body>
+</html>

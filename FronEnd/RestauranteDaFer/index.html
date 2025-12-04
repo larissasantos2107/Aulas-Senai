@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="restaurantefer.css">
+    <title>Restaurante da Fer</title>
+</head>
+<body>
+    <div class="conteiner">
+        <h1>Restaurante da Fer</h1>
+        <div class="menu">
+            <label>Escolha seu prato: </label>
+            <select id="prato">
+                <option value = "0">Selecione um prato </option>
+                <option value = "25">Strogonoff</option>
+                <option value = "100">Bobó de camarão</option>
+                <option value = "90">Sushi</option>
+                <option value = "27">Lasanha</option>
+
+            </select>
+        </div>
+    <div class= "quantidade">
+        <label>Quantidade</label>
+        <input type="number" id="quantidade" min="1" value="1">
+    </div>
+    <button onclick="CalcularTotal()">Calcular</button>
+    <p id="resultado"></p>
+    </div>
+    <script src="restaurantefer.js"></script>
+    
+
+</body>
+</html>

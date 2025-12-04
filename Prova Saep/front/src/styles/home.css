@@ -1,0 +1,60 @@
+.home-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #f8f8f8;
+}
+
+.home-header {
+  width: 100%;
+  padding: 15px 25px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.home-icon {
+  color: #333;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.home-header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+.home-cards {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 260px;
+  height: 140px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  transition: .2s;
+}
+
+.card h2 {
+  color: #333;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
